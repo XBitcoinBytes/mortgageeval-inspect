@@ -1,0 +1,19 @@
+[project]
+name = "mortgageeval-inspect"
+version = "1.0.0"
+description = "MortgageEval open sample (78 questions) as an Inspect AI task. LLM-judged behavior proxy; not the official MortgageEval score."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+dependencies = ["inspect_ai>=0.3", "datasets"]
+
+[project.urls]
+Homepage = "https://mortgageeval.com"
+Dataset = "https://huggingface.co/datasets/keeptheclient/mortgageeval-open-questions"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/mortgageeval_inspect"]
